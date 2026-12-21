@@ -1,8 +1,10 @@
 # meenatchicostumes
 
-Frontend for **Meenatchi Cine Costumes and Makeovers** — Kolathur, Chennai.
+# frontend
 
-React + Vite site. The Node API runs separately on port `5055`.
+React + Vite website for **Meenatchi Cine Costumes and Makeovers**.
+
+The Node API lives in `../backend` on port `5055`.
 
 ```bash
 npm install

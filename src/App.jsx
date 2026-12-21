@@ -27,7 +27,7 @@ function Shell() {
     return (
       <div className="boot-screen">
         <p>Could not reach the costume studio API.</p>
-        <p>{error || "Start the Node server on port 5055, then run the React app."}</p>
+        <p>{error || "Start the backend on port 5055, then run the frontend."}</p>
       </div>
     );
   }
