@@ -1,4 +1,4 @@
-const API = `${import.meta.env.VITE_API_URL || ""}/api`;
+const API = `${(import.meta.env.VITE_API_URL || "").replace(/\/$/, "")}/api`;
 
 async function getJson(path) {
   const res = await fetch(`${API}${path}`);
